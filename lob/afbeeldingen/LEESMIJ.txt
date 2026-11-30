@@ -1,0 +1,12 @@
+Zet je afbeeldingen in deze map met precies deze namen:
+
+  afbeelding1.png  -> paneel 1 (begin)
+  afbeelding2.png  -> paneel 2 (uitdaging)
+  afbeelding3.png  -> paneel 3 (actie)
+  afbeelding4.png  -> paneel 4 (actie)
+  afbeelding5.png  -> paneel 5 (resultaat)
+  afbeelding6.png  -> paneel 6 (optioneel)
+
+Let op: kleine letters, en .png (niet .PNG of .jpg).
+Heb je een .jpg? Pas dan in index.html de bestandsnaam aan, bv. afbeelding1.jpg.
+Vierkante afbeeldingen passen het mooist.
